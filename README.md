@@ -1,5 +1,8 @@
 # Music Playlist Sorter
 
+BY: Thabo Magotho
+CSE23-074
+
 ## 1. Project Overview
 
 The Music Playlist Sorter is a console-based Python application that allows users to create, organise and manage music playlists. The application uses object-oriented programming, text file storage and the Pygame library for MP3 audio playback.
